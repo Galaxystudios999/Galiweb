@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galiweb</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="phone-container">
+        
+        <header class="app-header">
+            <span class="nav-tab active" id="tab-for-you">For You</span>
+            <span class="nav-tab" id="tab-liked">Liked</span>
+        </header>
+        
+        <main class="feed-container" id="feed">
+            <div id="new-videos-container"></div>
+        </main>
+
+            <div class="profile-screen" id="profile-view">
+            <div class="profile-avatar">👤</div>
+            
+            <div class="username-container">
+                <h2 id="profile-username">Guest_User</h2>
+                <input type="text" id="username-input" style="display: none;">
+            </div>
+            
+            <button id="edit-username-btn">Edit Username</button>
+            
+            <div class="profile-stats">
+                <div class="stat-box">
+                    <span id="stat-liked-count">0</span>
+                    <label>Liked Clips</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-nav-bar">
+            <div class="nav-btn" id="nav-home-btn">🏠 Feed</div>
+            
+            <div class="upload-zone">
+                <input type="file" id="video-upload" accept="video/*">
+                <label for="video-upload" class="upload-btn">+</label>
+            </div>
+            
+            <div class="nav-btn" id="nav-profile-btn">👤 Profile</div>
+        </div>
+
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-storage-compat.js"></script>
+
+    <script src="index.js"></script>
+</body>
+</html>
